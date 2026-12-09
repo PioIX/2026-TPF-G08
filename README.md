@@ -1,5 +1,2 @@
-# 2026-TPF-G08ardgeqaedaertgerati7dfsfddngbhtyjtjtfrt67ukrytrrfgniipomo9oni
-gdzzfcbzdftzagz
-aaaa
-kkk
-hola
+# 2026-TPF-G08 diciembre
+hola profe, estoy en diciembre y me quede libre
